@@ -1,0 +1,244 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Modern 3D Educational Design System - Contemporary UI with Glass Morphism */
+
+@layer base {
+  :root {
+    --background: 235 23% 97%;
+    --foreground: 235 16% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 235 16% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 235 16% 12%;
+
+    /* Modern Electric Blue Primary */
+    --primary: 225 100% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 225 100% 70%;
+    --primary-dark: 225 100% 50%;
+
+    /* Vibrant Cyan Secondary */
+    --secondary: 190 85% 55%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-light: 190 85% 65%;
+
+    --muted: 235 23% 96%;
+    --muted-foreground: 235 12% 45%;
+
+    --accent: 285 85% 70%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 85% 65%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 235 20% 92%;
+    --input: 235 20% 94%;
+    --ring: 225 100% 60%;
+
+    /* Modern status colors */
+    --success: 145 80% 50%;
+    --success-foreground: 0 0% 100%;
+    --warning: 40 100% 60%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Contemporary Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(225 100% 60%) 0%, hsl(285 85% 70%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(190 85% 55%) 0%, hsl(225 100% 60%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(225 100% 60%) 0%, hsl(190 85% 55%) 50%, hsl(285 85% 70%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100% / 0.8) 0%, hsl(235 23% 97% / 0.9) 100%);
+    --gradient-glass: linear-gradient(145deg, hsl(0 0% 100% / 0.1) 0%, hsl(0 0% 100% / 0.05) 100%);
+    --gradient-mesh: radial-gradient(circle at 20% 80%, hsl(225 100% 60% / 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 20%, hsl(285 85% 70% / 0.3) 0%, transparent 50%);
+
+    /* Modern 3D Shadows */
+    --shadow-soft: 0 4px 20px -2px hsl(225 100% 60% / 0.15), 0 2px 8px -1px hsl(225 100% 60% / 0.1);
+    --shadow-medium: 0 12px 32px -4px hsl(225 100% 60% / 0.2), 0 6px 16px -2px hsl(225 100% 60% / 0.15);
+    --shadow-large: 0 24px 48px -8px hsl(225 100% 60% / 0.3), 0 12px 24px -4px hsl(225 100% 60% / 0.2);
+    --shadow-glow: 0 0 40px hsl(225 100% 60% / 0.4);
+    --shadow-glass: 0 8px 32px hsl(235 16% 12% / 0.1), inset 0 1px 1px hsl(0 0% 100% / 0.9);
+
+    /* Glass Morphism Effects */
+    --glass-bg: hsl(0 0% 100% / 0.1);
+    --glass-border: hsl(0 0% 100% / 0.2);
+    --glass-backdrop: blur(20px) saturate(180%);
+
+    /* 3D Transform Properties */
+    --transform-3d: perspective(1000px);
+    --transform-card: rotateX(0deg) rotateY(0deg) translateZ(0px);
+    --transform-card-hover: rotateX(-5deg) rotateY(5deg) translateZ(20px);
+
+    /* Modern Animations */
+    --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-medium: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 235 50% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 235 40% 12%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 235 40% 12%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 225 100% 70%;
+    --primary-foreground: 235 50% 8%;
+    --primary-light: 225 100% 80%;
+    --primary-dark: 225 100% 60%;
+
+    --secondary: 190 85% 65%;
+    --secondary-foreground: 235 50% 8%;
+    --secondary-light: 190 85% 75%;
+
+    --muted: 235 30% 15%;
+    --muted-foreground: 235 15% 65%;
+
+    --accent: 285 85% 80%;
+    --accent-foreground: 235 50% 8%;
+
+    --destructive: 0 85% 70%;
+    --destructive-foreground: 0 0% 95%;
+
+    --success: 145 80% 60%;
+    --success-foreground: 0 0% 95%;
+    --warning: 40 100% 70%;
+    --warning-foreground: 235 50% 8%;
+
+    --border: 235 30% 20%;
+    --input: 235 30% 18%;
+    --ring: 225 100% 70%;
+
+    /* Dark mode modern gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(225 100% 70%) 0%, hsl(285 85% 80%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(190 85% 65%) 0%, hsl(225 100% 70%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(225 100% 70%) 0%, hsl(190 85% 65%) 50%, hsl(285 85% 80%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(235 40% 12% / 0.9) 0%, hsl(235 30% 15% / 0.8) 100%);
+    --gradient-glass: linear-gradient(145deg, hsl(0 0% 100% / 0.05) 0%, hsl(0 0% 100% / 0.02) 100%);
+    --gradient-mesh: radial-gradient(circle at 20% 80%, hsl(225 100% 70% / 0.2) 0%, transparent 50%), radial-gradient(circle at 80% 20%, hsl(285 85% 80% / 0.2) 0%, transparent 50%);
+
+    /* Dark mode 3D shadows */
+    --shadow-soft: 0 4px 20px -2px hsl(225 100% 70% / 0.2), 0 2px 8px -1px hsl(0 0% 0% / 0.3);
+    --shadow-medium: 0 12px 32px -4px hsl(225 100% 70% / 0.3), 0 6px 16px -2px hsl(0 0% 0% / 0.4);
+    --shadow-large: 0 24px 48px -8px hsl(225 100% 70% / 0.4), 0 12px 24px -4px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 40px hsl(225 100% 70% / 0.5);
+    --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.3), inset 0 1px 1px hsl(0 0% 100% / 0.1);
+
+    /* Dark glass morphism */
+    --glass-bg: hsl(0 0% 0% / 0.2);
+    --glass-border: hsl(0 0% 100% / 0.1);
+    --glass-backdrop: blur(20px) saturate(180%);
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    background: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--muted)) 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  /* Glass morphism utility classes */
+  .glass {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: var(--glass-backdrop);
+    -webkit-backdrop-filter: var(--glass-backdrop);
+  }
+
+  .glass-card {
+    @apply glass;
+    box-shadow: var(--shadow-glass);
+    border-radius: 1rem;
+  }
+
+  /* 3D Transform utilities */
+  .transform-3d {
+    transform-style: preserve-3d;
+    perspective: var(--transform-3d);
+  }
+
+  .card-3d {
+    transform: var(--transform-card);
+    transition: var(--transition-medium);
+  }
+
+  .card-3d:hover {
+    transform: var(--transform-card-hover);
+  }
+
+  /* Modern button styles */
+  .btn-modern {
+    @apply relative overflow-hidden;
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--secondary)) 100%);
+    box-shadow: var(--shadow-medium);
+    transition: var(--transition-medium);
+  }
+
+  .btn-modern::before {
+    content: '';
+    @apply absolute inset-0 opacity-0 transition-opacity duration-300;
+    background: linear-gradient(135deg, hsl(var(--secondary)) 0%, hsl(var(--accent)) 100%);
+  }
+
+  .btn-modern:hover::before {
+    @apply opacity-100;
+  }
+
+  .btn-modern:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-large);
+  }
+
+  /* Animated background */
+  .animated-bg {
+    background: var(--gradient-mesh);
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(1deg); }
+  }
+
+  /* Glowing effects */
+  .glow {
+    box-shadow: var(--shadow-glow);
+    animation: pulse-glow 2s ease-in-out infinite alternate;
+  }
+
+  @keyframes pulse-glow {
+    from { box-shadow: var(--shadow-glow); }
+    to { box-shadow: var(--shadow-large); }
+  }
+}
